@@ -1,6 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { LanguageSelector } from '../navigation/language-selector';
+import { ThemeSelector } from '../theme/theme-selector';
 import { MobileNav } from '../navigation/mobile-nav';
 import { navItems } from '../navigation/nav-items';
 
@@ -25,6 +26,7 @@ export async function Header() {
         </nav>
         <div className="hidden items-center gap-3 xl:flex">
           <LanguageSelector id="lang-desktop" />
+          <ThemeSelector id="theme-desktop" />
         </div>
         <MobileNav />
       </div>

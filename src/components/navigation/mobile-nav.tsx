@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { Link, usePathname } from '@/i18n/navigation';
 import { LanguageSelector } from './language-selector';
+import { ThemeSelector } from '../theme/theme-selector';
 import { navItems } from './nav-items';
 
 export function MobileNav() {
@@ -19,7 +20,7 @@ export function MobileNav() {
     const prev = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') { setOpen(false); btn.current?.focus(); }
+      if (e.key === 'Escape' && !e.defaultPrevented) { setOpen(false); btn.current?.focus(); }
     };
     document.addEventListener('keydown', onKey);
     return () => { document.body.style.overflow = prev; document.removeEventListener('keydown', onKey); };
@@ -54,6 +55,7 @@ export function MobileNav() {
             </ul>
             <div className="mt-6 flex flex-col items-start gap-4">
               <LanguageSelector id="lang-mobile" />
+              <ThemeSelector id="theme-mobile" />
             </div>
           </nav>
         </div>

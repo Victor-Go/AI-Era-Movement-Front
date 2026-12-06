@@ -30,7 +30,7 @@ export async function Footer() {
           <p className="max-w-xl text-sm text-ink-2">{t('footer.statement')}</p>
           <div className="flex flex-wrap items-center gap-3">
             <LanguageSelector id="lang-footer" />
-            <ThemeSelector />
+            <ThemeSelector id="theme-footer" />
           </div>
         </div>
       </div>
