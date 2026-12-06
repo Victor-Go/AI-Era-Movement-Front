@@ -1,0 +1,311 @@
+{
+  "meta": {
+    "siteName": "AI Era Movement",
+    "homeTitle": "AI Era Movement — A New Social Contract for Humanity",
+    "homeDescription": "A global, open intellectual movement exploring how civilization, economies, institutions, and human rights should evolve in the age of artificial intelligence."
+  },
+  "common": {
+    "skip": "Skip to content",
+    "menu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "mainNav": "Main navigation",
+    "footerNav": "Footer navigation",
+    "readMore": "Read more"
+  },
+  "nav": {
+    "about": "About",
+    "vision": "Our Vision",
+    "principles": "Principles",
+    "manifesto": "Manifesto",
+    "join": "Join Us",
+    "cta": "Explore the Movement"
+  },
+  "footer": {
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "statement": "AI Era Movement — A Global Open Movement for Humanity in the Age of AI."
+  },
+  "home": {
+    "heroEyebrow": "The Future of AI Must Include Humanity",
+    "heroTitle": "A New Social Contract for Humanity.",
+    "heroSub": "Technology is advancing. Humanity must evolve with it.",
+    "heroBody": [
+      "Artificial intelligence is transforming how we work, create, govern, and live.",
+      "But who will own the future? Who will benefit from its prosperity? And how do we ensure that humanity remains at the center of progress?",
+      "We believe these questions belong to everyone."
+    ],
+    "heroCta1": "Explore Our Vision",
+    "heroCta2": "Read Our Declaration",
+    "turning": {
+      "title": "Humanity Is Entering a New Era.",
+      "body": [
+        "For centuries, our economic systems, political institutions, and social structures have been shaped by human labor, capital, and the distribution of power.",
+        "Artificial intelligence is challenging these foundations.",
+        "As machines take on an increasing share of production and cognitive work, fundamental questions emerge:"
+      ],
+      "questions": [
+        "What happens to the relationship between labor and wealth?",
+        "Who owns the means of production?",
+        "How should technological prosperity be distributed?",
+        "What should governments become?",
+        "How do we protect human dignity and autonomy?"
+      ],
+      "closing": "This is not merely a technological transformation. It is a question about the future of human civilization."
+    },
+    "vision": {
+      "title": "Rethinking the Foundations of Civilization.",
+      "intro": "Six open domains of inquiry. Each is a set of questions, not a set of conclusions.",
+      "cta": "See all research domains"
+    },
+    "principles": {
+      "title": "Progress Must Serve Humanity.",
+      "body": [
+        "Technological progress should not be measured solely by productivity, efficiency, or economic growth.",
+        "It should also be measured by how it improves human lives and protects fundamental rights."
+      ],
+      "cta": "Read the principles"
+    },
+    "declaration": {
+      "label": "Founding Declaration",
+      "title": "A New Social Contract for Humanity.",
+      "preview": "For centuries, human civilization has been shaped by labor, capital, institutions, and the distribution of power. Artificial intelligence is challenging the foundations of this social order.",
+      "note": "This is an initial proposal, open to public discussion and revision. It does not claim to represent a global consensus.",
+      "cta": "Read the Full Declaration"
+    },
+    "open": {
+      "title": "The Future Should Be Shaped By Everyone.",
+      "body": [
+        "We are building an open platform for people from different countries, professions, cultures, and intellectual traditions.",
+        "Researchers, developers, economists, philosophers, policymakers, artists, and ordinary citizens all have a place in this conversation.",
+        "We welcome disagreement, critical thinking, and constructive debate."
+      ],
+      "cta": "Explore How to Participate"
+    },
+    "join": {
+      "title": "Help Shape the Future.",
+      "body": [
+        "The future of humanity should not simply be determined by a small group of institutions, corporations, or individuals.",
+        "Join the conversation and help shape the ideas that will define our future."
+      ],
+      "note": "Community registration is not yet available. For now, you can write to us by email.",
+      "cta": "Write to us"
+    }
+  },
+  "about": {
+    "title": "About AI Era Movement",
+    "description": "What AI Era Movement is, why it exists, and how it approaches the questions of the AI era.",
+    "lead": "AI Era Movement is a global, open intellectual movement dedicated to exploring how human civilization, economic systems, political institutions, and human rights should evolve in the age of artificial intelligence.",
+    "what": {
+      "title": "What it is",
+      "body": "An open platform where people can explore, debate, research, and develop ideas about the future of humanity. It is not an AI company, a cryptocurrency project, a political party, or a conventional charity."
+    },
+    "why": {
+      "title": "Why it exists",
+      "body": "Artificial intelligence is changing how humanity produces wealth, distributes power, governs societies, and experiences life. The questions this raises should not be settled by a small group. They deserve a broad and serious public conversation."
+    },
+    "mission": {
+      "title": "Our mission",
+      "body": "To create an open global space where people from every country and profession can explore how the age of AI should be shaped, so that humanity has a voice in its own future."
+    },
+    "approach": {
+      "title": "An open intellectual approach",
+      "body": "We remain open to different economic and political schools of thought. We do not present capitalism, socialism, liberalism, or any other ideology as the predetermined answer. We encourage rigorous discussion, empirical research, criticism, and institutional experimentation."
+    },
+    "limits": {
+      "title": "What we do not claim",
+      "body": "AI Era Movement does not currently claim to be a registered foundation or any other legal entity. It has no endorsements to announce, and it does not speak on behalf of humanity."
+    }
+  },
+  "vision": {
+    "title": "Our Vision",
+    "description": "Six open domains of inquiry for the age of AI, with the key questions in each.",
+    "lead": "Rethinking the foundations of civilization means asking questions across six connected domains.",
+    "notice": "These are open research questions. No research findings are claimed, and dedicated editorial pages for each domain are forthcoming.",
+    "questionsLabel": "Key research questions",
+    "relatedLabel": "Related declaration chapters",
+    "domains": [
+      {
+        "title": "Economic Transformation",
+        "short": "How should capitalism and other economic systems evolve to ensure broad prosperity in the age of AI?",
+        "questions": [
+          "How might economic systems adapt when human labor is no longer the primary source of production?",
+          "Which measures of prosperity should guide economic institutions beyond productivity and growth?"
+        ]
+      },
+      {
+        "title": "Ownership & Wealth Distribution",
+        "short": "Who should own AI-generated productive assets, and how should wealth be distributed across generations?",
+        "questions": [
+          "Who should own and govern AI-generated productive assets?",
+          "How could the benefits of those assets be shared fairly across generations?"
+        ]
+      },
+      {
+        "title": "Governance & Democracy",
+        "short": "How should governments evolve, and how can power remain transparent, accountable, and constrained?",
+        "questions": [
+          "How can power remain transparent, accountable, and constrained when decisions are increasingly automated?",
+          "What institutional safeguards could keep public decision-making democratic?"
+        ]
+      },
+      {
+        "title": "Human Rights & Freedom",
+        "short": "How do we protect human dignity, privacy, autonomy, and freedom in an increasingly automated world?",
+        "questions": [
+          "How can privacy and freedom of thought be protected in an increasingly automated world?",
+          "Which rights should be recognized or strengthened in response to AI?"
+        ]
+      },
+      {
+        "title": "Human Life & Potential",
+        "short": "What should education, work, relationships, creativity, and meaningful living look like?",
+        "questions": [
+          "What should education look like when machines perform more cognitive tasks?",
+          "How can people find meaning, creativity, and community beyond paid work?"
+        ]
+      },
+      {
+        "title": "Global Justice & Future Generations",
+        "short": "How do we protect global equality, environmental sustainability, and the rights of future generations?",
+        "questions": [
+          "How can the benefits of AI be shared across countries rather than concentrated in a few?",
+          "How should the interests of future generations and the environment be weighed in decisions about AI?"
+        ]
+      }
+    ]
+  },
+  "principlesPage": {
+    "title": "Our Principles",
+    "description": "Five foundational values: human dignity, freedom, equality, justice, and autonomy.",
+    "lead": "Progress Must Serve Humanity.",
+    "items": [
+      {
+        "title": "Human Dignity",
+        "body": "Every person has inherent worth that does not depend on their economic usefulness."
+      },
+      {
+        "title": "Freedom",
+        "body": "People should remain free to think, speak, choose, and shape their own lives, including in an increasingly automated world."
+      },
+      {
+        "title": "Equality",
+        "body": "The benefits and burdens of technological change should not be reserved for a privileged few."
+      },
+      {
+        "title": "Justice",
+        "body": "Institutions should be fair, accountable, and answerable to the people they affect, today and across generations."
+      },
+      {
+        "title": "Autonomy",
+        "body": "Individuals and communities should keep meaningful control over the decisions that shape their lives."
+      }
+    ],
+    "noteTitle": "Principles are not policies",
+    "note": "These principles are values, not policy programs. They do not prescribe an economic system, a party, or a law. Many different policy paths may be compatible with them, and those paths are open to debate."
+  },
+  "manifesto": {
+    "title": "A New Social Contract for Humanity.",
+    "description": "The Founding Declaration of AI Era Movement, Draft 0.1, open for discussion.",
+    "subtitle": "A Call to Rethink Humanity's Future in the Age of AI.",
+    "version": "Draft 0.1",
+    "status": "Open for Discussion",
+    "disclaimer": "This is an initial proposal, open to public discussion and revision. It has not been formally adopted by anyone and does not claim to represent a global consensus.",
+    "howToRead": "How to read this draft: each chapter is tagged as framing, an open question, or an invitation. Draft 0.1 states values and open questions only. It proposes no specific policy mechanisms.",
+    "kinds": {
+      "framing": "Framing",
+      "question": "Open question",
+      "invitation": "Invitation"
+    },
+    "chapters": [
+      {
+        "title": "The Turning Point",
+        "paragraphs": [
+          "For centuries, human civilization has been shaped by labor, capital, institutions, and the distribution of power.",
+          "Artificial intelligence is challenging the foundations of this social order.",
+          "It is changing not only how we work, but who creates wealth, who owns productive resources, who makes decisions, and who benefits from progress.",
+          "We believe this transformation demands more than technological innovation. It demands a renewed examination of the principles upon which human society is built."
+        ],
+        "questions": []
+      },
+      {
+        "title": "Human Dignity",
+        "paragraphs": [],
+        "questions": [
+          "How can we protect human dignity, freedom, and autonomy?"
+        ]
+      },
+      {
+        "title": "Economic Justice",
+        "paragraphs": [],
+        "questions": [
+          "Should the benefits of technological progress be accessible to everyone?",
+          "How should economic systems evolve when human labor is no longer the primary source of production?"
+        ]
+      },
+      {
+        "title": "Power and Governance",
+        "paragraphs": [],
+        "questions": [
+          "Who should own and govern the technologies shaping our future?"
+        ]
+      },
+      {
+        "title": "Our Shared Future",
+        "paragraphs": [
+          "We do not believe there is one predetermined answer."
+        ],
+        "questions": [
+          "What kind of society do we want future generations to inherit?"
+        ]
+      },
+      {
+        "title": "An Open Invitation",
+        "paragraphs": [
+          "We believe these questions deserve open, rigorous, and inclusive global discussion.",
+          "We welcome different perspectives, challenge established assumptions, and seek ideas that can help humanity build a more just, free, and prosperous future.",
+          "The future should not simply happen to humanity. Humanity should have a voice in shaping it."
+        ],
+        "questions": []
+      }
+    ],
+    "closing": "An Open Invitation to Humanity.",
+    "revisionsTitle": "Revision history",
+    "revisionDraft01": "Initial draft published for public discussion.",
+    "revisionNote": "Later revisions will be listed here only when they actually take place.",
+    "joinCta": "Explore how to participate"
+  },
+  "join": {
+    "title": "Join the Conversation",
+    "description": "How to take part in AI Era Movement, and how to contact us.",
+    "lead": "The future should be shaped by everyone. Here are the ways in which you can take part.",
+    "waysTitle": "Ways to participate",
+    "ways": [
+      "Read and discuss ideas.",
+      "Submit research.",
+      "Contribute translations.",
+      "Share constructive criticism.",
+      "Propose new questions.",
+      "Help develop future projects."
+    ],
+    "statusNote": "These are intentions, not running programs. There is currently no membership, newsletter, or submission system. For now, the way to take part is to read, reflect, and write to us.",
+    "contactTitle": "Contact",
+    "contactBody": "Community registration is not yet available. To share a question, a criticism, or an offer to help, write to us by email.",
+    "contactCta": "Write to us by email"
+  },
+  "privacy": {
+    "title": "Privacy",
+    "description": "How this website handles your data.",
+    "intro": "This is a plain-language summary, not yet a formal privacy policy.",
+    "items": [
+      "This website is static. It has no accounts, forms, advertising, or analytics.",
+      "Your theme choice (light, dark, or system) is stored in your browser's local storage. It stays on your device and is not sent to us.",
+      "Our hosting provider may process standard server logs, such as IP addresses, to deliver the site securely.",
+      "If you write to us by email, we receive the address and the content you send."
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "_doc": "Canonical renderings of key terms. Translators and reviewers must use these. Machine drafts; to be confirmed by human reviewers.",
+  "terms": {
+    "Human Dignity": {
+      "zh-CN": "人的尊严",
+      "zh-TW": "人的尊嚴",
+      "ja": "人間の尊厳",
+      "ko": "인간의 존엄",
+      "fr": "dignité humaine",
+      "de": "Menschenwürde",
+      "ru": "человеческое достоинство",
+      "it": "dignità umana",
+      "es": "dignidad humana",
+      "pt": "dignidade humana"
+    },
+    "Economic Justice": {
+      "zh-CN": "经济正义",
+      "zh-TW": "經濟正義",
+      "ja": "経済的正義",
+      "ko": "경제적 정의",
+      "fr": "justice économique",
+      "de": "wirtschaftliche Gerechtigkeit",
+      "ru": "экономическая справедливость",
+      "it": "giustizia economica",
+      "es": "justicia económica",
+      "pt": "justiça económica"
+    },
+    "Human Autonomy": {
+      "zh-CN": "人的自主",
+      "zh-TW": "人的自主",
+      "ja": "人間の自律",
+      "ko": "인간의 자율성",
+      "fr": "autonomie humaine",
+      "de": "menschliche Autonomie",
+      "ru": "человеческая автономия",
+      "it": "autonomia umana",
+      "es": "autonomía humana",
+      "pt": "autonomia humana"
+    },
+    "Intergenerational Justice": {
+      "zh-CN": "代际正义",
+      "zh-TW": "世代正義",
+      "ja": "世代間正義",
+      "ko": "세대 간 정의",
+      "fr": "justice intergénérationnelle",
+      "de": "Generationengerechtigkeit",
+      "ru": "справедливость между поколениями",
+      "it": "giustizia intergenerazionale",
+      "es": "justicia intergeneracional",
+      "pt": "justiça intergeracional"
+    },
+    "AI Capital": {
+      "zh-CN": "人工智能资本",
+      "zh-TW": "人工智慧資本",
+      "ja": "AI資本",
+      "ko": "AI 자본",
+      "fr": "capital d'IA",
+      "de": "KI-Kapital",
+      "ru": "капитал ИИ",
+      "it": "capitale di IA",
+      "es": "capital de IA",
+      "pt": "capital de IA"
+    },
+    "Means of Production": {
+      "zh-CN": "生产资料",
+      "zh-TW": "生產資料",
+      "ja": "生産手段",
+      "ko": "생산수단",
+      "fr": "moyens de production",
+      "de": "Produktionsmittel",
+      "ru": "средства производства",
+      "it": "mezzi di produzione",
+      "es": "medios de producción",
+      "pt": "meios de produção"
+    },
+    "Social Contract": {
+      "zh-CN": "社会契约",
+      "zh-TW": "社會契約",
+      "ja": "社会契約",
+      "ko": "사회계약",
+      "fr": "contrat social",
+      "de": "Gesellschaftsvertrag",
+      "ru": "общественный договор",
+      "it": "contratto sociale",
+      "es": "contrato social",
+      "pt": "contrato social"
+    },
+    "Cognitive Liberty": {
+      "zh-CN": "认知自由",
+      "zh-TW": "認知自由",
+      "ja": "認知的自由",
+      "ko": "인지적 자유",
+      "fr": "liberté cognitive",
+      "de": "kognitive Freiheit",
+      "ru": "когнитивная свобода",
+      "it": "libertà cognitiva",
+      "es": "libertad cognitiva",
+      "pt": "liberdade cognitiva"
+    },
+    "Democratic Governance": {
+      "zh-CN": "民主治理",
+      "zh-TW": "民主治理",
+      "ja": "民主的統治",
+      "ko": "민주적 통치",
+      "fr": "gouvernance démocratique",
+      "de": "demokratische Regierungsführung",
+      "ru": "демократическое управление",
+      "it": "governance democratica",
+      "es": "gobernanza democrática",
+      "pt": "governação democrática"
+    }
+  }
+}

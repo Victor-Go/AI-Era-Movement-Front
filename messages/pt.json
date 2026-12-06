@@ -1,0 +1,311 @@
+{
+  "meta": {
+    "siteName": "AI Era Movement",
+    "homeTitle": "AI Era Movement — Um novo contrato social para a humanidade",
+    "homeDescription": "Um movimento intelectual global e aberto que explora como a civilização, as economias, as instituições e os direitos humanos devem evoluir na era da inteligência artificial."
+  },
+  "common": {
+    "skip": "Saltar para o conteúdo",
+    "menu": "Abrir o menu",
+    "closeMenu": "Fechar o menu",
+    "language": "Idioma",
+    "theme": "Tema",
+    "light": "Claro",
+    "dark": "Escuro",
+    "system": "Sistema",
+    "mainNav": "Navegação principal",
+    "footerNav": "Navegação do rodapé",
+    "readMore": "Ler mais"
+  },
+  "nav": {
+    "about": "Sobre",
+    "vision": "A nossa visão",
+    "principles": "Princípios",
+    "manifesto": "Manifesto",
+    "join": "Junte-se a nós",
+    "cta": "Conheça o movimento"
+  },
+  "footer": {
+    "contact": "Contacto",
+    "privacy": "Privacidade",
+    "statement": "AI Era Movement — Um movimento global e aberto pela humanidade na era da IA."
+  },
+  "home": {
+    "heroEyebrow": "O futuro da IA tem de incluir a humanidade",
+    "heroTitle": "Um novo contrato social para a humanidade.",
+    "heroSub": "A tecnologia avança. A humanidade tem de evoluir com ela.",
+    "heroBody": [
+      "A inteligência artificial está a transformar a forma como trabalhamos, criamos, governamos e vivemos.",
+      "Mas a quem pertencerá o futuro? Quem beneficiará da sua prosperidade? E como garantir que a humanidade permanece no centro do progresso?",
+      "Acreditamos que estas perguntas pertencem a todos."
+    ],
+    "heroCta1": "Conheça a nossa visão",
+    "heroCta2": "Leia a nossa declaração",
+    "turning": {
+      "title": "A humanidade está a entrar numa nova era.",
+      "body": [
+        "Durante séculos, os nossos sistemas económicos, instituições políticas e estruturas sociais foram moldados pelo trabalho humano, pelo capital e pela distribuição do poder.",
+        "A inteligência artificial está a pôr em causa estes alicerces.",
+        "À medida que as máquinas assumem uma parte crescente da produção e do trabalho cognitivo, surgem questões fundamentais:"
+      ],
+      "questions": [
+        "O que acontece à relação entre o trabalho e a riqueza?",
+        "Quem é dono dos meios de produção?",
+        "Como deve ser distribuída a prosperidade tecnológica?",
+        "Em que devem tornar-se os governos?",
+        "Como protegemos a dignidade e a autonomia humanas?"
+      ],
+      "closing": "Esta não é apenas uma transformação tecnológica. É uma questão sobre o futuro da civilização humana."
+    },
+    "vision": {
+      "title": "Repensar os alicerces da civilização.",
+      "intro": "Seis domínios de investigação abertos. Cada um é um conjunto de perguntas, não de conclusões.",
+      "cta": "Ver todos os domínios de investigação"
+    },
+    "principles": {
+      "title": "O progresso tem de servir a humanidade.",
+      "body": [
+        "O progresso tecnológico não deve ser medido apenas pela produtividade, pela eficiência ou pelo crescimento económico.",
+        "Deve também ser medido pela forma como melhora a vida das pessoas e protege os direitos fundamentais."
+      ],
+      "cta": "Ler os princípios"
+    },
+    "declaration": {
+      "label": "Declaração fundadora",
+      "title": "Um novo contrato social para a humanidade.",
+      "preview": "Durante séculos, a civilização humana foi moldada pelo trabalho, pelo capital, pelas instituições e pela distribuição do poder. A inteligência artificial está a pôr em causa os alicerces desta ordem social.",
+      "note": "Esta é uma proposta inicial, aberta à discussão pública e à revisão. Não pretende representar um consenso global.",
+      "cta": "Ler a declaração completa"
+    },
+    "open": {
+      "title": "O futuro deve ser moldado por todos.",
+      "body": [
+        "Estamos a construir uma plataforma aberta para pessoas de diferentes países, profissões, culturas e tradições intelectuais.",
+        "Investigadores, programadores, economistas, filósofos, decisores políticos, artistas e cidadãos comuns têm todos um lugar nesta conversa.",
+        "Acolhemos a discordância, o pensamento crítico e o debate construtivo."
+      ],
+      "cta": "Saiba como participar"
+    },
+    "join": {
+      "title": "Ajude a moldar o futuro.",
+      "body": [
+        "O futuro da humanidade não deve ser determinado simplesmente por um pequeno grupo de instituições, empresas ou indivíduos.",
+        "Junte-se à conversa e ajude a moldar as ideias que irão definir o nosso futuro."
+      ],
+      "note": "O registo na comunidade ainda não está disponível. Por agora, pode escrever-nos por e-mail.",
+      "cta": "Escreva-nos"
+    }
+  },
+  "about": {
+    "title": "Sobre o AI Era Movement",
+    "description": "O que é o AI Era Movement, porque existe e como aborda as questões da era da IA.",
+    "lead": "O AI Era Movement é um movimento intelectual global e aberto, dedicado a explorar como a civilização humana, os sistemas económicos, as instituições políticas e os direitos humanos devem evoluir na era da inteligência artificial.",
+    "what": {
+      "title": "O que é",
+      "body": "Uma plataforma aberta onde as pessoas podem explorar, debater, investigar e desenvolver ideias sobre o futuro da humanidade. Não é uma empresa de IA, um projeto de criptomoedas, um partido político nem uma organização de caridade convencional."
+    },
+    "why": {
+      "title": "Porque existe",
+      "body": "A inteligência artificial está a mudar a forma como a humanidade produz riqueza, distribui o poder, governa as sociedades e vive a vida. As questões que isto levanta não devem ser decididas por um pequeno grupo. Merecem uma conversa pública ampla e séria."
+    },
+    "mission": {
+      "title": "A nossa missão",
+      "body": "Criar um espaço global aberto onde pessoas de todos os países e profissões possam explorar como deve ser moldada a era da IA, para que a humanidade tenha voz no seu próprio futuro."
+    },
+    "approach": {
+      "title": "Uma abordagem intelectual aberta",
+      "body": "Permanecemos abertos a diferentes escolas de pensamento económico e político. Não apresentamos o capitalismo, o socialismo, o liberalismo ou qualquer outra ideologia como a resposta predeterminada. Incentivamos a discussão rigorosa, a investigação empírica, a crítica e a experimentação institucional."
+    },
+    "limits": {
+      "title": "O que não afirmamos",
+      "body": "O AI Era Movement não afirma atualmente ser uma fundação registada nem qualquer outra entidade jurídica. Não tem apoios a anunciar e não fala em nome da humanidade."
+    }
+  },
+  "vision": {
+    "title": "A nossa visão",
+    "description": "Seis domínios de investigação abertos para a era da IA, com as perguntas-chave de cada um.",
+    "lead": "Repensar os alicerces da civilização significa fazer perguntas em seis domínios interligados.",
+    "notice": "Estas são perguntas de investigação abertas. Não se alega qualquer resultado de investigação, e estão em preparação páginas editoriais dedicadas a cada domínio.",
+    "questionsLabel": "Perguntas de investigação-chave",
+    "relatedLabel": "Capítulos relacionados da declaração",
+    "domains": [
+      {
+        "title": "Transformação económica",
+        "short": "Como devem evoluir o capitalismo e outros sistemas económicos para assegurar uma prosperidade ampla na era da IA?",
+        "questions": [
+          "Como poderão os sistemas económicos adaptar-se quando o trabalho humano deixar de ser a principal fonte de produção?",
+          "Que medidas de prosperidade, para além da produtividade e do crescimento, devem orientar as instituições económicas?"
+        ]
+      },
+      {
+        "title": "Propriedade e distribuição da riqueza",
+        "short": "Quem deve ser dono dos ativos produtivos gerados pela IA e como deve a riqueza ser distribuída entre gerações?",
+        "questions": [
+          "Quem deve ser dono dos ativos produtivos gerados pela IA e governá-los?",
+          "Como poderão os benefícios desses ativos ser partilhados de forma justa entre gerações?"
+        ]
+      },
+      {
+        "title": "Governação e democracia",
+        "short": "Como devem evoluir os governos e como pode o poder permanecer transparente, responsável e limitado?",
+        "questions": [
+          "Como pode o poder permanecer transparente, responsável e limitado quando as decisões são cada vez mais automatizadas?",
+          "Que salvaguardas institucionais poderiam manter democrática a tomada de decisões públicas?"
+        ]
+      },
+      {
+        "title": "Direitos humanos e liberdade",
+        "short": "Como protegemos a dignidade humana, a privacidade, a autonomia e a liberdade num mundo cada vez mais automatizado?",
+        "questions": [
+          "Como podem a privacidade e a liberdade de pensamento ser protegidas num mundo cada vez mais automatizado?",
+          "Que direitos devem ser reconhecidos ou reforçados em resposta à IA?"
+        ]
+      },
+      {
+        "title": "Vida humana e potencial",
+        "short": "Como devem ser a educação, o trabalho, as relações, a criatividade e uma vida com sentido?",
+        "questions": [
+          "Como deve ser a educação quando as máquinas realizam mais tarefas cognitivas?",
+          "Como podem as pessoas encontrar sentido, criatividade e comunidade para além do trabalho remunerado?"
+        ]
+      },
+      {
+        "title": "Justiça global e gerações futuras",
+        "short": "Como protegemos a igualdade global, a sustentabilidade ambiental e os direitos das gerações futuras?",
+        "questions": [
+          "Como podem os benefícios da IA ser partilhados entre países em vez de concentrados em poucos?",
+          "Como devem os interesses das gerações futuras e do ambiente ser ponderados nas decisões sobre a IA?"
+        ]
+      }
+    ]
+  },
+  "principlesPage": {
+    "title": "Os nossos princípios",
+    "description": "Cinco valores fundamentais: dignidade humana, liberdade, igualdade, justiça e autonomia.",
+    "lead": "O progresso tem de servir a humanidade.",
+    "items": [
+      {
+        "title": "Dignidade humana",
+        "body": "Cada pessoa tem um valor inerente que não depende da sua utilidade económica."
+      },
+      {
+        "title": "Liberdade",
+        "body": "As pessoas devem permanecer livres para pensar, falar, escolher e moldar a sua própria vida, também num mundo cada vez mais automatizado."
+      },
+      {
+        "title": "Igualdade",
+        "body": "Os benefícios e os encargos da mudança tecnológica não devem ficar reservados a uns poucos privilegiados."
+      },
+      {
+        "title": "Justiça",
+        "body": "As instituições devem ser justas, responsáveis e prestar contas às pessoas que afetam, hoje e entre gerações."
+      },
+      {
+        "title": "Autonomia",
+        "body": "Os indivíduos e as comunidades devem manter um controlo real sobre as decisões que moldam a sua vida."
+      }
+    ],
+    "noteTitle": "Os princípios não são políticas",
+    "note": "Estes princípios são valores, não programas políticos. Não prescrevem um sistema económico, um partido ou uma lei. Muitos caminhos políticos diferentes podem ser compatíveis com eles, e esses caminhos estão abertos ao debate."
+  },
+  "manifesto": {
+    "title": "Um novo contrato social para a humanidade.",
+    "description": "A Declaração fundadora do AI Era Movement, rascunho 0.1, aberta à discussão.",
+    "subtitle": "Um apelo a repensar o futuro da humanidade na era da IA.",
+    "version": "Rascunho 0.1",
+    "status": "Aberta à discussão",
+    "disclaimer": "Esta é uma proposta inicial, aberta à discussão pública e à revisão. Não foi formalmente adotada por ninguém e não pretende representar um consenso global.",
+    "howToRead": "Como ler este rascunho: cada capítulo está identificado como enquadramento, pergunta aberta ou convite. O rascunho 0.1 apenas enuncia valores e perguntas abertas. Não propõe mecanismos políticos específicos.",
+    "kinds": {
+      "framing": "Enquadramento",
+      "question": "Pergunta aberta",
+      "invitation": "Convite"
+    },
+    "chapters": [
+      {
+        "title": "O ponto de viragem",
+        "paragraphs": [
+          "Durante séculos, a civilização humana foi moldada pelo trabalho, pelo capital, pelas instituições e pela distribuição do poder.",
+          "A inteligência artificial está a pôr em causa os alicerces desta ordem social.",
+          "Está a mudar não só a forma como trabalhamos, mas também quem cria riqueza, quem possui os recursos produtivos, quem toma as decisões e quem beneficia do progresso.",
+          "Acreditamos que esta transformação exige mais do que inovação tecnológica. Exige um novo exame dos princípios sobre os quais a sociedade humana é construída."
+        ],
+        "questions": []
+      },
+      {
+        "title": "Dignidade humana",
+        "paragraphs": [],
+        "questions": [
+          "Como podemos proteger a dignidade, a liberdade e a autonomia humanas?"
+        ]
+      },
+      {
+        "title": "Justiça económica",
+        "paragraphs": [],
+        "questions": [
+          "Devem os benefícios do progresso tecnológico ser acessíveis a todos?",
+          "Como devem evoluir os sistemas económicos quando o trabalho humano deixar de ser a principal fonte de produção?"
+        ]
+      },
+      {
+        "title": "Poder e governação",
+        "paragraphs": [],
+        "questions": [
+          "Quem deve ser dono das tecnologias que moldam o nosso futuro e governá-las?"
+        ]
+      },
+      {
+        "title": "O nosso futuro partilhado",
+        "paragraphs": [
+          "Não acreditamos que exista uma única resposta predeterminada."
+        ],
+        "questions": [
+          "Que tipo de sociedade queremos que as gerações futuras herdem?"
+        ]
+      },
+      {
+        "title": "Um convite aberto",
+        "paragraphs": [
+          "Acreditamos que estas perguntas merecem uma discussão global aberta, rigorosa e inclusiva.",
+          "Acolhemos perspetivas diferentes, questionamos pressupostos estabelecidos e procuramos ideias que ajudem a humanidade a construir um futuro mais justo, livre e próspero.",
+          "O futuro não deve simplesmente acontecer à humanidade. A humanidade deve ter voz na sua construção."
+        ],
+        "questions": []
+      }
+    ],
+    "closing": "Um convite aberto à humanidade.",
+    "revisionsTitle": "Histórico de revisões",
+    "revisionDraft01": "Primeiro rascunho publicado para discussão pública.",
+    "revisionNote": "As revisões posteriores só serão listadas aqui quando realmente ocorrerem.",
+    "joinCta": "Saiba como participar"
+  },
+  "join": {
+    "title": "Junte-se à conversa",
+    "description": "Como participar no AI Era Movement e como nos contactar.",
+    "lead": "O futuro deve ser moldado por todos. Eis as formas de participar.",
+    "waysTitle": "Formas de participar",
+    "ways": [
+      "Ler e debater ideias.",
+      "Submeter investigação.",
+      "Contribuir com traduções.",
+      "Partilhar críticas construtivas.",
+      "Propor novas perguntas.",
+      "Ajudar a desenvolver projetos futuros."
+    ],
+    "statusNote": "Estas são intenções, não programas em funcionamento. Atualmente não existe adesão, newsletter nem sistema de submissão. Por agora, participar significa ler, refletir e escrever-nos.",
+    "contactTitle": "Contacto",
+    "contactBody": "O registo na comunidade ainda não está disponível. Para partilhar uma pergunta, uma crítica ou uma oferta de ajuda, escreva-nos por e-mail.",
+    "contactCta": "Escreva-nos por e-mail"
+  },
+  "privacy": {
+    "title": "Privacidade",
+    "description": "Como este website trata os seus dados.",
+    "intro": "Este é um resumo em linguagem simples, ainda não uma política de privacidade formal.",
+    "items": [
+      "Este website é estático. Não tem contas, formulários, publicidade nem análise de tráfego.",
+      "A sua escolha de tema (claro, escuro ou sistema) é guardada no armazenamento local do navegador. Permanece no seu dispositivo e não nos é enviada.",
+      "O nosso fornecedor de alojamento pode processar registos de servidor normais, como endereços IP, para entregar o site em segurança.",
+      "Se nos escrever por e-mail, recebemos o endereço e o conteúdo que enviar."
+    ]
+  }
+}

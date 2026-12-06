@@ -1,0 +1,33 @@
+{
+  "name": "ai-era-movement",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official website of AI Era Movement",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out -l 4173",
+    "typecheck": "tsc --noEmit",
+    "check:translations": "tsx scripts/check-translations.ts",
+    "check:content": "tsx scripts/validate-content.ts",
+    "test:e2e": "playwright test",
+    "verify": "npm run typecheck && npm run check:translations && npm run build && npm run check:content"
+  },
+  "dependencies": {
+    "next": "^16.5.0",
+    "next-intl": "^4.16.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "serve": "^14.2.4",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.0"
+  }
+}

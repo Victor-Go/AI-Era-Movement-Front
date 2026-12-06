@@ -1,0 +1,72 @@
+{
+  "_doc": "Per-locale translation metadata. Statuses: original | translation-pending | machine-draft | human-reviewed | approved. English is the source of truth.",
+  "sourceVersion": "1.0.0",
+  "locales": {
+    "en": {
+      "status": "original",
+      "review": "n/a",
+      "translationVersion": "1.0.0",
+      "lastUpdated": "2026-12-06"
+    },
+    "zh-CN": {
+      "status": "machine-draft",
+      "review": "not-reviewed",
+      "translationVersion": "1.0.0",
+      "lastUpdated": "2026-12-06"
+    },
+    "zh-TW": {
+      "status": "machine-draft",
+      "review": "not-reviewed",
+      "translationVersion": "1.0.0",
+      "lastUpdated": "2026-12-06"
+    },
+    "ja": {
+      "status": "machine-draft",
+      "review": "not-reviewed",
+      "translationVersion": "1.0.0",
+      "lastUpdated": "2026-12-06"
+    },
+    "ko": {
+      "status": "machine-draft",
+      "review": "not-reviewed",
+      "translationVersion": "1.0.0",
+      "lastUpdated": "2026-12-06"
+    },
+    "fr": {
+      "status": "machine-draft",
+      "review": "not-reviewed",
+      "translationVersion": "1.0.0",
+      "lastUpdated": "2026-12-06"
+    },
+    "de": {
+      "status": "machine-draft",
+      "review": "not-reviewed",
+      "translationVersion": "1.0.0",
+      "lastUpdated": "2026-12-06"
+    },
+    "ru": {
+      "status": "machine-draft",
+      "review": "not-reviewed",
+      "translationVersion": "1.0.0",
+      "lastUpdated": "2026-12-06"
+    },
+    "it": {
+      "status": "machine-draft",
+      "review": "not-reviewed",
+      "translationVersion": "1.0.0",
+      "lastUpdated": "2026-12-06"
+    },
+    "es": {
+      "status": "machine-draft",
+      "review": "not-reviewed",
+      "translationVersion": "1.0.0",
+      "lastUpdated": "2026-12-06"
+    },
+    "pt": {
+      "status": "machine-draft",
+      "review": "not-reviewed",
+      "translationVersion": "1.0.0",
+      "lastUpdated": "2026-12-06"
+    }
+  }
+}

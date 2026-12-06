@@ -1,0 +1,311 @@
+{
+  "meta": {
+    "siteName": "AI Era Movement",
+    "homeTitle": "AI Era Movement — Ein neuer Gesellschaftsvertrag für die Menschheit",
+    "homeDescription": "Eine globale, offene intellektuelle Bewegung, die erforscht, wie sich Zivilisation, Wirtschaft, Institutionen und Menschenrechte im Zeitalter der künstlichen Intelligenz entwickeln sollten."
+  },
+  "common": {
+    "skip": "Zum Inhalt springen",
+    "menu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "language": "Sprache",
+    "theme": "Darstellung",
+    "light": "Hell",
+    "dark": "Dunkel",
+    "system": "System",
+    "mainNav": "Hauptnavigation",
+    "footerNav": "Navigation im Seitenfuß",
+    "readMore": "Mehr lesen"
+  },
+  "nav": {
+    "about": "Über uns",
+    "vision": "Unsere Vision",
+    "principles": "Prinzipien",
+    "manifesto": "Manifest",
+    "join": "Mitmachen",
+    "cta": "Die Bewegung entdecken"
+  },
+  "footer": {
+    "contact": "Kontakt",
+    "privacy": "Datenschutz",
+    "statement": "AI Era Movement — Eine globale, offene Bewegung für die Menschheit im Zeitalter der KI."
+  },
+  "home": {
+    "heroEyebrow": "Die Zukunft der KI muss die Menschheit einschließen",
+    "heroTitle": "Ein neuer Gesellschaftsvertrag für die Menschheit.",
+    "heroSub": "Die Technologie schreitet voran. Die Menschheit muss sich mit ihr weiterentwickeln.",
+    "heroBody": [
+      "Künstliche Intelligenz verändert, wie wir arbeiten, schaffen, regieren und leben.",
+      "Doch wem wird die Zukunft gehören? Wer wird von ihrem Wohlstand profitieren? Und wie stellen wir sicher, dass der Mensch im Mittelpunkt des Fortschritts bleibt?",
+      "Wir glauben, dass diese Fragen alle angehen."
+    ],
+    "heroCta1": "Unsere Vision entdecken",
+    "heroCta2": "Unsere Erklärung lesen",
+    "turning": {
+      "title": "Die Menschheit tritt in ein neues Zeitalter ein.",
+      "body": [
+        "Jahrhundertelang wurden unsere Wirtschaftssysteme, politischen Institutionen und gesellschaftlichen Strukturen von menschlicher Arbeit, Kapital und der Verteilung von Macht geprägt.",
+        "Künstliche Intelligenz stellt diese Grundlagen infrage.",
+        "Da Maschinen einen wachsenden Teil der Produktion und der kognitiven Arbeit übernehmen, stellen sich grundlegende Fragen:"
+      ],
+      "questions": [
+        "Was geschieht mit dem Verhältnis von Arbeit und Wohlstand?",
+        "Wem gehören die Produktionsmittel?",
+        "Wie sollte der technologische Wohlstand verteilt werden?",
+        "Was sollten Regierungen werden?",
+        "Wie schützen wir die Würde und Autonomie des Menschen?"
+      ],
+      "closing": "Das ist nicht bloß ein technologischer Wandel. Es ist eine Frage nach der Zukunft der menschlichen Zivilisation."
+    },
+    "vision": {
+      "title": "Die Grundlagen der Zivilisation neu denken.",
+      "intro": "Sechs offene Fragenfelder. Jedes ist eine Sammlung von Fragen, nicht von Schlussfolgerungen.",
+      "cta": "Alle Forschungsfelder ansehen"
+    },
+    "principles": {
+      "title": "Fortschritt muss der Menschheit dienen.",
+      "body": [
+        "Technologischer Fortschritt sollte nicht allein an Produktivität, Effizienz oder Wirtschaftswachstum gemessen werden.",
+        "Er sollte auch daran gemessen werden, wie er das Leben der Menschen verbessert und Grundrechte schützt."
+      ],
+      "cta": "Die Prinzipien lesen"
+    },
+    "declaration": {
+      "label": "Gründungserklärung",
+      "title": "Ein neuer Gesellschaftsvertrag für die Menschheit.",
+      "preview": "Jahrhundertelang wurde die menschliche Zivilisation von Arbeit, Kapital, Institutionen und der Verteilung von Macht geprägt. Künstliche Intelligenz stellt die Grundlagen dieser sozialen Ordnung infrage.",
+      "note": "Dies ist ein erster Vorschlag, offen für öffentliche Diskussion und Überarbeitung. Er erhebt nicht den Anspruch, einen globalen Konsens zu vertreten.",
+      "cta": "Die vollständige Erklärung lesen"
+    },
+    "open": {
+      "title": "Die Zukunft sollte von allen gestaltet werden.",
+      "body": [
+        "Wir bauen eine offene Plattform für Menschen aus verschiedenen Ländern, Berufen, Kulturen und intellektuellen Traditionen.",
+        "Forschende, Entwickler, Ökonomen, Philosophen, politische Entscheidungsträger, Künstler und ganz normale Bürger haben alle einen Platz in diesem Gespräch.",
+        "Wir begrüßen Widerspruch, kritisches Denken und konstruktive Debatte."
+      ],
+      "cta": "So können Sie mitmachen"
+    },
+    "join": {
+      "title": "Gestalten Sie die Zukunft mit.",
+      "body": [
+        "Die Zukunft der Menschheit sollte nicht einfach von einer kleinen Gruppe von Institutionen, Unternehmen oder Einzelpersonen bestimmt werden.",
+        "Nehmen Sie am Gespräch teil und helfen Sie, die Ideen zu formen, die unsere Zukunft prägen werden."
+      ],
+      "note": "Eine Registrierung für die Community ist noch nicht möglich. Derzeit können Sie uns per E-Mail schreiben.",
+      "cta": "Schreiben Sie uns"
+    }
+  },
+  "about": {
+    "title": "Über AI Era Movement",
+    "description": "Was AI Era Movement ist, warum es existiert und wie es die Fragen des KI-Zeitalters angeht.",
+    "lead": "AI Era Movement ist eine globale, offene intellektuelle Bewegung, die erforscht, wie sich die menschliche Zivilisation, Wirtschaftssysteme, politische Institutionen und Menschenrechte im Zeitalter der künstlichen Intelligenz entwickeln sollten.",
+    "what": {
+      "title": "Was es ist",
+      "body": "Eine offene Plattform, auf der Menschen Ideen über die Zukunft der Menschheit erkunden, diskutieren, erforschen und weiterentwickeln können. Es ist weder ein KI-Unternehmen noch ein Kryptowährungsprojekt, weder eine politische Partei noch eine herkömmliche Wohltätigkeitsorganisation."
+    },
+    "why": {
+      "title": "Warum es existiert",
+      "body": "Künstliche Intelligenz verändert, wie die Menschheit Wohlstand erzeugt, Macht verteilt, Gesellschaften regiert und das Leben erfährt. Die dadurch aufgeworfenen Fragen sollten nicht von einer kleinen Gruppe entschieden werden. Sie verdienen ein breites und ernsthaftes öffentliches Gespräch."
+    },
+    "mission": {
+      "title": "Unsere Mission",
+      "body": "Einen offenen globalen Raum zu schaffen, in dem Menschen aus allen Ländern und Berufen erkunden können, wie das KI-Zeitalter gestaltet werden sollte, damit die Menschheit bei ihrer eigenen Zukunft mitreden kann."
+    },
+    "approach": {
+      "title": "Ein offener intellektueller Ansatz",
+      "body": "Wir bleiben offen für unterschiedliche wirtschaftliche und politische Denkschulen. Wir stellen weder den Kapitalismus noch den Sozialismus, den Liberalismus oder irgendeine andere Ideologie als vorbestimmte Antwort dar. Wir fördern strenge Diskussion, empirische Forschung, Kritik und institutionelle Experimente."
+    },
+    "limits": {
+      "title": "Was wir nicht behaupten",
+      "body": "AI Era Movement behauptet derzeit nicht, eine eingetragene Stiftung oder eine andere juristische Person zu sein. Es gibt keine Unterstützungserklärungen zu verkünden, und die Bewegung spricht nicht im Namen der Menschheit."
+    }
+  },
+  "vision": {
+    "title": "Unsere Vision",
+    "description": "Sechs offene Fragenfelder für das KI-Zeitalter mit den jeweiligen Kernfragen.",
+    "lead": "Die Grundlagen der Zivilisation neu zu denken bedeutet, Fragen in sechs miteinander verbundenen Feldern zu stellen.",
+    "notice": "Dies sind offene Forschungsfragen. Es werden keine Forschungsergebnisse behauptet, und eigene redaktionelle Seiten für jedes Feld sind in Vorbereitung.",
+    "questionsLabel": "Zentrale Forschungsfragen",
+    "relatedLabel": "Zugehörige Kapitel der Erklärung",
+    "domains": [
+      {
+        "title": "Wirtschaftlicher Wandel",
+        "short": "Wie sollten sich der Kapitalismus und andere Wirtschaftssysteme entwickeln, um im KI-Zeitalter breiten Wohlstand zu sichern?",
+        "questions": [
+          "Wie könnten sich Wirtschaftssysteme anpassen, wenn menschliche Arbeit nicht mehr die wichtigste Quelle der Produktion ist?",
+          "Welche Wohlstandsmaße sollten wirtschaftliche Institutionen über Produktivität und Wachstum hinaus leiten?"
+        ]
+      },
+      {
+        "title": "Eigentum und Vermögensverteilung",
+        "short": "Wem sollten KI-erzeugte Produktivvermögen gehören, und wie sollte Wohlstand über Generationen verteilt werden?",
+        "questions": [
+          "Wem sollten KI-erzeugte Produktivvermögen gehören, und wer sollte sie verwalten?",
+          "Wie könnten die Vorteile dieser Vermögen gerecht über Generationen geteilt werden?"
+        ]
+      },
+      {
+        "title": "Regierungsführung und Demokratie",
+        "short": "Wie sollten sich Regierungen entwickeln, und wie kann Macht transparent, rechenschaftspflichtig und begrenzt bleiben?",
+        "questions": [
+          "Wie kann Macht transparent, rechenschaftspflichtig und begrenzt bleiben, wenn Entscheidungen zunehmend automatisiert werden?",
+          "Welche institutionellen Schutzvorkehrungen könnten öffentliche Entscheidungen demokratisch halten?"
+        ]
+      },
+      {
+        "title": "Menschenrechte und Freiheit",
+        "short": "Wie schützen wir Menschenwürde, Privatsphäre, Autonomie und Freiheit in einer zunehmend automatisierten Welt?",
+        "questions": [
+          "Wie können Privatsphäre und Gedankenfreiheit in einer zunehmend automatisierten Welt geschützt werden?",
+          "Welche Rechte sollten als Reaktion auf KI anerkannt oder gestärkt werden?"
+        ]
+      },
+      {
+        "title": "Menschliches Leben und Potenzial",
+        "short": "Wie sollten Bildung, Arbeit, Beziehungen, Kreativität und ein sinnvolles Leben aussehen?",
+        "questions": [
+          "Wie sollte Bildung aussehen, wenn Maschinen mehr kognitive Aufgaben übernehmen?",
+          "Wie können Menschen jenseits bezahlter Arbeit Sinn, Kreativität und Gemeinschaft finden?"
+        ]
+      },
+      {
+        "title": "Globale Gerechtigkeit und künftige Generationen",
+        "short": "Wie schützen wir globale Gleichheit, ökologische Nachhaltigkeit und die Rechte künftiger Generationen?",
+        "questions": [
+          "Wie können die Vorteile der KI zwischen den Ländern geteilt statt in wenigen konzentriert werden?",
+          "Wie sollten die Interessen künftiger Generationen und der Umwelt bei Entscheidungen über KI gewichtet werden?"
+        ]
+      }
+    ]
+  },
+  "principlesPage": {
+    "title": "Unsere Prinzipien",
+    "description": "Fünf Grundwerte: Menschenwürde, Freiheit, Gleichheit, Gerechtigkeit und Autonomie.",
+    "lead": "Fortschritt muss der Menschheit dienen.",
+    "items": [
+      {
+        "title": "Menschenwürde",
+        "body": "Jeder Mensch hat einen innewohnenden Wert, der nicht von seinem wirtschaftlichen Nutzen abhängt."
+      },
+      {
+        "title": "Freiheit",
+        "body": "Menschen sollten frei bleiben, zu denken, zu sprechen, zu wählen und ihr eigenes Leben zu gestalten, auch in einer zunehmend automatisierten Welt."
+      },
+      {
+        "title": "Gleichheit",
+        "body": "Die Vorteile und Lasten des technologischen Wandels sollten nicht einer privilegierten Minderheit vorbehalten sein."
+      },
+      {
+        "title": "Gerechtigkeit",
+        "body": "Institutionen sollten fair und rechenschaftspflichtig sein und gegenüber den Menschen verantwortlich, die sie betreffen, heute und über Generationen hinweg."
+      },
+      {
+        "title": "Autonomie",
+        "body": "Einzelne und Gemeinschaften sollten eine echte Kontrolle über die Entscheidungen behalten, die ihr Leben prägen."
+      }
+    ],
+    "noteTitle": "Prinzipien sind keine Politik",
+    "note": "Diese Prinzipien sind Werte, keine politischen Programme. Sie schreiben weder ein Wirtschaftssystem noch eine Partei oder ein Gesetz vor. Viele unterschiedliche politische Wege können mit ihnen vereinbar sein, und diese Wege sind offen für Debatte."
+  },
+  "manifesto": {
+    "title": "Ein neuer Gesellschaftsvertrag für die Menschheit.",
+    "description": "Die Gründungserklärung von AI Era Movement, Entwurf 0.1, offen für Diskussion.",
+    "subtitle": "Ein Aufruf, die Zukunft der Menschheit im Zeitalter der KI neu zu denken.",
+    "version": "Entwurf 0.1",
+    "status": "Offen für Diskussion",
+    "disclaimer": "Dies ist ein erster Vorschlag, offen für öffentliche Diskussion und Überarbeitung. Er wurde von niemandem formell angenommen und erhebt nicht den Anspruch, einen globalen Konsens zu vertreten.",
+    "howToRead": "So lesen Sie diesen Entwurf: Jedes Kapitel ist als Rahmung, offene Frage oder Einladung gekennzeichnet. Entwurf 0.1 formuliert nur Werte und offene Fragen. Er schlägt keine konkreten politischen Instrumente vor.",
+    "kinds": {
+      "framing": "Rahmung",
+      "question": "Offene Frage",
+      "invitation": "Einladung"
+    },
+    "chapters": [
+      {
+        "title": "Der Wendepunkt",
+        "paragraphs": [
+          "Jahrhundertelang wurde die menschliche Zivilisation von Arbeit, Kapital, Institutionen und der Verteilung von Macht geprägt.",
+          "Künstliche Intelligenz stellt die Grundlagen dieser sozialen Ordnung infrage.",
+          "Sie verändert nicht nur, wie wir arbeiten, sondern auch, wer Wohlstand schafft, wer produktive Ressourcen besitzt, wer Entscheidungen trifft und wer vom Fortschritt profitiert.",
+          "Wir glauben, dass dieser Wandel mehr verlangt als technologische Innovation. Er verlangt eine neue Prüfung der Prinzipien, auf denen die menschliche Gesellschaft beruht."
+        ],
+        "questions": []
+      },
+      {
+        "title": "Menschenwürde",
+        "paragraphs": [],
+        "questions": [
+          "Wie können wir Menschenwürde, Freiheit und Autonomie schützen?"
+        ]
+      },
+      {
+        "title": "Wirtschaftliche Gerechtigkeit",
+        "paragraphs": [],
+        "questions": [
+          "Sollten die Vorteile des technologischen Fortschritts für alle zugänglich sein?",
+          "Wie sollten sich Wirtschaftssysteme entwickeln, wenn menschliche Arbeit nicht mehr die wichtigste Quelle der Produktion ist?"
+        ]
+      },
+      {
+        "title": "Macht und Regierungsführung",
+        "paragraphs": [],
+        "questions": [
+          "Wem sollten die Technologien gehören, die unsere Zukunft prägen, und wer sollte sie lenken?"
+        ]
+      },
+      {
+        "title": "Unsere gemeinsame Zukunft",
+        "paragraphs": [
+          "Wir glauben nicht, dass es eine vorbestimmte Antwort gibt."
+        ],
+        "questions": [
+          "Welche Art von Gesellschaft sollen künftige Generationen erben?"
+        ]
+      },
+      {
+        "title": "Eine offene Einladung",
+        "paragraphs": [
+          "Wir glauben, dass diese Fragen eine offene, strenge und inklusive globale Diskussion verdienen.",
+          "Wir begrüßen unterschiedliche Perspektiven, stellen etablierte Annahmen infrage und suchen Ideen, die der Menschheit helfen können, eine gerechtere, freiere und wohlhabendere Zukunft aufzubauen.",
+          "Die Zukunft sollte der Menschheit nicht einfach widerfahren. Die Menschheit sollte bei ihrer Gestaltung mitreden können."
+        ],
+        "questions": []
+      }
+    ],
+    "closing": "Eine offene Einladung an die Menschheit.",
+    "revisionsTitle": "Änderungsverlauf",
+    "revisionDraft01": "Erster Entwurf zur öffentlichen Diskussion veröffentlicht.",
+    "revisionNote": "Spätere Überarbeitungen werden hier nur aufgeführt, wenn sie tatsächlich stattfinden.",
+    "joinCta": "So können Sie mitmachen"
+  },
+  "join": {
+    "title": "Am Gespräch teilnehmen",
+    "description": "Wie Sie bei AI Era Movement mitmachen können und wie Sie uns erreichen.",
+    "lead": "Die Zukunft sollte von allen gestaltet werden. Hier sind die Möglichkeiten, sich zu beteiligen.",
+    "waysTitle": "Möglichkeiten zur Beteiligung",
+    "ways": [
+      "Ideen lesen und diskutieren.",
+      "Forschung einreichen.",
+      "Übersetzungen beisteuern.",
+      "Konstruktive Kritik teilen.",
+      "Neue Fragen vorschlagen.",
+      "Bei der Entwicklung künftiger Projekte helfen."
+    ],
+    "statusNote": "Das sind Absichten, keine laufenden Programme. Derzeit gibt es keine Mitgliedschaft, keinen Newsletter und kein Einreichungssystem. Im Moment besteht die Beteiligung darin, zu lesen, nachzudenken und uns zu schreiben.",
+    "contactTitle": "Kontakt",
+    "contactBody": "Eine Registrierung für die Community ist noch nicht möglich. Wenn Sie eine Frage, Kritik oder ein Hilfsangebot mitteilen möchten, schreiben Sie uns per E-Mail.",
+    "contactCta": "Per E-Mail schreiben"
+  },
+  "privacy": {
+    "title": "Datenschutz",
+    "description": "Wie diese Website mit Ihren Daten umgeht.",
+    "intro": "Dies ist eine Zusammenfassung in einfacher Sprache und noch keine förmliche Datenschutzerklärung.",
+    "items": [
+      "Diese Website ist statisch. Sie hat keine Konten, Formulare, Werbung oder Analysewerkzeuge.",
+      "Ihre Wahl der Darstellung (hell, dunkel oder System) wird im lokalen Speicher Ihres Browsers abgelegt. Sie bleibt auf Ihrem Gerät und wird nicht an uns gesendet.",
+      "Unser Hosting-Anbieter kann übliche Server-Protokolle, etwa IP-Adressen, verarbeiten, um die Website sicher auszuliefern.",
+      "Wenn Sie uns per E-Mail schreiben, erhalten wir die Adresse und den Inhalt, den Sie senden."
+    ]
+  }
+}
